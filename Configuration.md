@@ -7,9 +7,6 @@ version: 1
 border-options:
   # How often, in ticks, players are checked for being outside of the world border.
   check-interval: 20
-  # Whether the edges of the world border should "snap" to chunk boundaries (e.g. 512 blocks instead of 500).
-  # This can look better on map plugins when there is no padding.
-  align-to-chunk: false
   # The message that is shown to players when they go outside of the world border.
   message: "&cYou have reached the edge of this world."
   # Should the message be displayed in the action bar, or in regular chat?
