@@ -18,11 +18,9 @@ border-options:
   # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
   sound: entity_enderman_teleport
   # Should mob spawning be prevented beyond the world border?
-  prevent-mob-spawns: true
+  prevent-mob-spawns: false
   # Should ender pearls work at all past the world border?
   prevent-enderpearl: false
-  # Moves the vanilla world border automatically when adding a square border.
-  sync-vanilla: false
 # Configuration for map integrations, including BlueMap, Dynmap, and Pl3xMap.
 map-options:
   # Whether specific integrations should be loaded.
