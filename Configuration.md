@@ -21,13 +21,13 @@ border-options:
   prevent-mob-spawns: false
   # Should ender pearls work at all past the world border?
   prevent-enderpearl: false
-# Configuration for map integrations, including BlueMap, Dynmap, and Pl3xMap.
+# Configuration for map integrations, including BlueMap, Dynmap, and Squaremap.
 map-options:
   # Whether specific integrations should be loaded.
   enable:
     bluemap: true
     dynmap: true
-    pl3xmap: true
+    squaremap: true
   # The label displayed in map UIs and when clicking on the border.
   label: "World Border"
   # Whether the border should be shown in the UI by default (Dynmap-only).
