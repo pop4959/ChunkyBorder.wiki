@@ -30,13 +30,13 @@ map-options:
     squaremap: true
   # The label displayed in map UIs and when clicking on the border.
   label: "World Border"
-  # Whether the border should be shown in the UI by default (Dynmap-only).
+  # Whether the border should be shown in the UI by default (if supported).
   hide-by-default: false
   # The hexadecimal color code of the world border shown on the map.
   # For help with this, visit a site like https://www.color-hex.com/
   color: FF0000
-  # The line weight of the border (Dynmap-only).
+  # The line weight of the border (if supported).
   weight: 3
-  # The line priority of the border (Dynmap-only).
+  # The line priority of the border (if supported).
   priority: 0
 ```
