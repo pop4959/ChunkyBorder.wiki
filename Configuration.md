@@ -21,6 +21,15 @@ border-options:
   prevent-mob-spawns: false
   # Should ender pearls work at all past the world border?
   prevent-enderpearl: false
+  # Should chorus fruit work at all past the world border?
+  prevent-chorus-fruit: false
+  # Whether the server-side particle border visualizer is active.
+  visualizer-enabled: false
+  # The distance from the player that particles will be spawned when approaching the border.
+  # Setting this to a high value may cause lag for players with slow internet due to the number of particles.
+  visualizer-range: 8
+  # The color of the particles spawned by the border visualizer.
+  visualizer-color: 20A0FF
 # Configuration for map integrations, including BlueMap, Dynmap, and Squaremap.
 map-options:
   # Whether specific integrations should be loaded.
