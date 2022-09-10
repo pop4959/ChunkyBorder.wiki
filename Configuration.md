@@ -17,7 +17,7 @@ border-options:
   # The sound to play when players go outside of the world border.
   # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
   sound: entity_enderman_teleport
-  # Should mob spawning be prevented beyond the world border?
+  # Should mob spawning occur past the world border?
   prevent-mob-spawns: false
   # Should ender pearls work at all past the world border?
   prevent-enderpearl: false
