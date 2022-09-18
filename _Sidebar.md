@@ -1,4 +1,5 @@
 * [Home](https://github.com/pop4959/ChunkyBorder/wiki)
+* [Installing](https://github.com/pop4959/ChunkyBorder/wiki/Installing)
 * [Commands](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
   * [Add](https://github.com/pop4959/ChunkyBorder/wiki/Commands#add)
   * [Remove](https://github.com/pop4959/ChunkyBorder/wiki/Commands#remove)
