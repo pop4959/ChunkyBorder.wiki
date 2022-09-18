@@ -1,1 +1,11 @@
-Welcome to the ChunkyBorder wiki!
+An add-on for Chunky which lets you create and manage world borders.
+
+![](https://i.imgur.com/YQNQgkC.png)
+
+**[[Installing]]** - Official download sources and installation instructions.
+
+**[[How To's]]** - Guides to help you with what you're trying to accomplish.
+
+**[[Commands]]** - Usage and permission information for every command, complete with examples.
+
+**[[Configuration]]** - Learn how to configure the plugin, with helpful comments.
