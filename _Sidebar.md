@@ -2,6 +2,7 @@
 * [Installing](https://github.com/pop4959/ChunkyBorder/wiki/Installing)
 * [How To](https://github.com/pop4959/ChunkyBorder/wiki/How-To's)
   * [Creating a border](https://github.com/pop4959/ChunkyBorder/wiki/Creating-a-border)
+  * [Border visualization](https://github.com/pop4959/ChunkyBorder/wiki/Border-visualization)
 * [Commands](https://github.com/pop4959/ChunkyBorder/wiki/Commands)
   * [Add](https://github.com/pop4959/ChunkyBorder/wiki/Commands#add)
   * [Remove](https://github.com/pop4959/ChunkyBorder/wiki/Commands#remove)
