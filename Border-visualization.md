@@ -1,6 +1,6 @@
 ## Setting up a world border visualizer
 
-Chunky Border comes with a powerful client-side and server-side border visualizer. These visualizers function similarly in that they allow players to see the custom world border you have set up. This is helpful especially when your border isn't square, as the vanilla game will not render these borders in-game.
+Chunky Border comes with a powerful client-side and server-side border visualizer. These visualizers function similarly to their vanilla counterpart in that they allow players to see the custom world border you have set up. This is helpful especially when your border isn't square, as the vanilla game will not render these borders in-game.
 
 The border visualizers in Chunky Border are disabled by default, so unless you add one you will not see the border.
 
