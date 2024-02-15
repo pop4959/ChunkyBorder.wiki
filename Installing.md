@@ -10,6 +10,7 @@
 
 **Bukkit**
 
+* [https://modrinth.com/mod/chunkyborder](https://modrinth.com/mod/chunkyborder)
 * [https://www.spigotmc.org/resources/chunkyborder.84278/](https://www.spigotmc.org/resources/chunkyborder.84278/)
 * [https://dev.bukkit.org/projects/chunky-border](https://dev.bukkit.org/projects/chunky-border)
 * [https://ci.codemc.io/view/Author/job/pop4959/job/ChunkyBorder/](https://ci.codemc.io/view/Author/job/pop4959/job/ChunkyBorder/)
