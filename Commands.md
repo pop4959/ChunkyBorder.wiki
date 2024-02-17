@@ -46,7 +46,7 @@
 
 `chunky border wrap both` - Enables "both" world border wrapping in the currently selected world. This wraps teleports across the border on both the x and z axes.
 
-`chunky border wrap radial` - Enables "both" world border wrapping in the currently selected world. This wraps teleports across the border radially from the center.
+`chunky border wrap radial` - Enables "radial" world border wrapping in the currently selected world. This wraps teleports across the border radially from the center.
 
 `chunky border wrap x` - Enables "x" world border wrapping in the currently selected world. This wraps teleports across the border only when crossing the x axis.
 
