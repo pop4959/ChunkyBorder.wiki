@@ -23,7 +23,9 @@
 
 **Forge**
 
-* Not currently available.
+* [https://modrinth.com/mod/chunkyborder](https://modrinth.com/mod/chunkyborder)
+* [https://www.curseforge.com/minecraft/mc-mods/chunky-border](https://www.curseforge.com/minecraft/mc-mods/chunky-border-forge)
+* [https://ci.codemc.io/view/Author/job/pop4959/job/ChunkyBorder/](https://ci.codemc.io/view/Author/job/pop4959/job/ChunkyBorder/)
 
 **Sponge**
 
