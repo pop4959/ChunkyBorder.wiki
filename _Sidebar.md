@@ -11,4 +11,5 @@
   * [Load](https://github.com/pop4959/ChunkyBorder/wiki/Commands#load)
   * [Bypass](https://github.com/pop4959/ChunkyBorder/wiki/Commands#bypass)
 * [Configuration](https://github.com/pop4959/ChunkyBorder/wiki/Configuration)
+* [FAQ](https://github.com/pop4959/ChunkyBorder/wiki/FAQ)
 * [Discord](https://discord.gg/ZwVJukcNQG)
