@@ -9,3 +9,5 @@ An add-on for Chunky which lets you create and manage world borders.
 **[[Commands]]** - Usage and permission information for every command, complete with examples.
 
 **[[Configuration]]** - Learn how to configure the plugin, with helpful comments.
+
+**[[FAQ]]** - Find answers to common questions, and known solutions to possible issues.
