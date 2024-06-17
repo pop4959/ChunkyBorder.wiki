@@ -21,7 +21,7 @@
 * [https://www.curseforge.com/minecraft/mc-mods/chunky-border](https://www.curseforge.com/minecraft/mc-mods/chunky-border)
 * [https://ci.codemc.io/view/Author/job/pop4959/job/ChunkyBorder/](https://ci.codemc.io/view/Author/job/pop4959/job/ChunkyBorder/)
 
-**Forge**
+**Forge/NeoForge**
 
 * [https://modrinth.com/mod/chunkyborder](https://modrinth.com/mod/chunkyborder)
 * [https://www.curseforge.com/minecraft/mc-mods/chunky-border](https://www.curseforge.com/minecraft/mc-mods/chunky-border-forge)
