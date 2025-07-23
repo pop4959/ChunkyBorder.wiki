@@ -30,12 +30,13 @@ border-options:
   visualizer-range: 8
   # The color of the particles spawned by the border visualizer.
   visualizer-color: 20A0FF
-# Configuration for map integrations, including BlueMap, Dynmap, and Squaremap.
+# Configuration for map integrations, including BlueMap, Dynmap, Pl3xMap, and Squaremap.
 map-options:
   # Whether specific integrations should be loaded.
   enable:
     bluemap: true
     dynmap: true
+    pl3xmap: true
     squaremap: true
   # The label displayed in map UIs and when clicking on the border.
   label: "World Border"
