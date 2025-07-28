@@ -10,6 +10,7 @@
   * [List](https://github.com/pop4959/ChunkyBorder/wiki/Commands#list)
   * [Load](https://github.com/pop4959/ChunkyBorder/wiki/Commands#load)
   * [Bypass](https://github.com/pop4959/ChunkyBorder/wiki/Commands#bypass)
+* [Permissions](https://github.com/pop4959/ChunkyBorder/wiki/Permissions)
 * [Configuration](https://github.com/pop4959/ChunkyBorder/wiki/Configuration)
 * [FAQ](https://github.com/pop4959/ChunkyBorder/wiki/FAQ)
 * [Discord](https://discord.gg/ZwVJukcNQG)
